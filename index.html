@@ -1050,6 +1050,7 @@ footer a { color: var(--muted); }
           jalons, par un livrable rédigé comme en entreprise (rapport d'incident, rapport de risques).</p>
         <div class="cta">
           <a class="btn primary" href="https://github.com/christianluvunga/hardening-scripts" target="_blank" rel="noopener noreferrer">Voir le script de durcissement sur GitHub ↗</a>
+          <a class="btn ghost" href="https://github.com/christianluvunga/hardening-scripts/tree/main/ansible" target="_blank" rel="noopener noreferrer">Voir le playbook Ansible ↗</a>
         </div>
       </div>
       <div class="kpis" aria-label="Le programme en chiffres">
@@ -1060,11 +1061,16 @@ footer a { color: var(--muted); }
       </div>
     </div>
 
-    <ol class="flow four">
+    <ol class="flow five">
       <li><h3>Durcissement système et réseau</h3>
         <p>Script Bash idempotent de durcissement Ubuntu : SSH par clé uniquement, double authentification
           conditionnelle, pare-feu UFW, fail2ban, compte applicatif à droits minimaux — validé par plusieurs
           relectures et une connexion SSH + MFA réelle depuis Kali.</p></li>
+      <li><h3>Automatisation du durcissement avec Ansible</h3>
+        <p>Playbook Ansible qui applique les mêmes règles à plusieurs serveurs, via un compte de service dédié
+          compatible MFA. Un <code>--check --diff</code> systématique a permis de repérer, avant toute application
+          réelle, une tâche qui aurait silencieusement écrasé la configuration SSH existante — idempotence prouvée
+          et score Lynis mesuré après coup.</p></li>
       <li><h3>Réponse à incident</h3>
         <p>Cycle complet NIST SP 800-61 sur une machine compromise : triage (comptes, clés SSH, tâches
           planifiées, intégrité des paquets), confinement, éradication, puis rapport d'incident rédigé comme en
@@ -1078,8 +1084,8 @@ footer a { color: var(--muted); }
     </ol>
 
     <p class="note"><strong>Formation en cours.</strong> Ce programme est suivi en parallèle de mon
-      Master 2 ERIS ; cette section sera complétée au fil des chapitres restants (sécurité web, durcissement
-      Windows, RGPD, OPNsense).</p>
+      Master 2 ERIS ; cette section sera complétée au fil des chapitres restants (sécurité des applications web,
+      OPNsense, SOAR).</p>
   </div>
 </section>
 
